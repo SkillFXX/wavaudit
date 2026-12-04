@@ -15,7 +15,7 @@ A lightweight Python CLI tool to compare a lossless audio file (WAV, FLAC) again
 Requires Python 3.8+.
 
 ```bash
-git clone [https://github.com/your-username/WavAudit.git](https://github.com/your-username/WavAudit.git)
+git clone [https://github.com/SkillFXX/wavaudit.git](https://github.com/SkillFXX/wavaudit.git)
 cd WavAudit
 pip install -r requirements.txt
 ```
